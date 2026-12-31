@@ -1,0 +1,10 @@
+Ekstrak ISI file paket_model_v2.zip (hasil unduhan dari Google Colab) ke folder ini.
+
+Setelah diekstrak, folder ini harus berisi:
+  models/
+  ├── model_kondisi_v2.joblib
+  ├── metadata_v2.json
+  └── requirements_deploy.txt
+
+Pastikan ketiga file langsung berada di folder models/, bukan di dalam subfolder lain
+(misalnya models/paket_model_v2/...).
