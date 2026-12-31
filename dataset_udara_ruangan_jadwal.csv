@@ -1,0 +1,111 @@
+ruangan,suhu,kelembaban,co2,jenis_ruangan,label
+R7 Ruang Kelas D3,16.0,35,380,ber_ac,sehat
+L6 Lab Sensor & Wireless,16.0,55,950,ber_ac,sedang
+L1 Lab Pemrograman 1,16.5,38,390,ber_ac,sehat
+L6 Lab Sensor & Wireless,16.5,70,1550,ber_ac,buruk
+L6 Lab Sensor & Wireless,17.0,40,400,ber_ac,sehat
+L9 Lab Keamanan dan Jaringan,17.0,58,1020,ber_ac,sedang
+L1 Lab Pemrograman 1,17.5,42,410,ber_ac,sehat
+L1 Lab Pemrograman 1,18.0,43,415,ber_ac,sehat
+L1 Lab Pemrograman 1,18.0,60,1100,ber_ac,sedang
+L6 Lab Sensor & Wireless,18.0,72,1650,ber_ac,buruk
+R7 Ruang Kelas D3,18.5,44,420,ber_ac,sehat
+L1 Lab Pemrograman 1,19.0,45,425,ber_ac,sehat
+L2 Lab Pemrograman 2,19.0,62,1150,ber_ac,sedang
+L6 Lab Sensor & Wireless,19.5,46,430,ber_ac,sehat
+L9 Lab Keamanan dan Jaringan,19.5,74,1750,ber_ac,buruk
+R7 Ruang Kelas D3,20.0,46,435,ber_ac,sehat
+L2 Lab Pemrograman 2,20.0,63,1200,ber_ac,sedang
+L2 Lab Pemrograman 2,20.5,47,440,ber_ac,sehat
+L9 Lab Keamanan dan Jaringan,21.0,48,445,ber_ac,sehat
+R7 Ruang Kelas D3,21.0,75,1800,ber_ac,buruk
+L6 Lab Sensor & Wireless,21.5,45,410,ber_ac,sehat
+L12 Lab Interface & Peripheral,22.0,47,425,ber_ac,sehat
+R7 Ruang Kelas D3,22.3,48,440,ber_ac,sehat
+L9 Lab Keamanan dan Jaringan,22.5,50,450,ber_ac,sehat
+L2 Lab Pemrograman 2,22.8,51,465,ber_ac,sehat
+L6 Lab Sensor & Wireless,23.0,52,480,ber_ac,sehat
+R7 Ruang Kelas D3,23.2,49,470,ber_ac,sehat
+L12 Lab Interface & Peripheral,23.5,50,490,ber_ac,sehat
+L12 Lab Interface & Peripheral,23.8,53,510,ber_ac,sehat
+L1 Lab Pemrograman 1,24.0,54,520,ber_ac,sehat
+L1 Lab Pemrograman 1,24.0,55,530,tanpa_ac,sehat
+L9 Lab Keamanan dan Jaringan,24.2,55,535,ber_ac,sehat
+R7 Ruang Kelas D3,24.5,52,550,ber_ac,sehat
+R7 Ruang Kelas D3,24.5,56,560,tanpa_ac,sehat
+L2 Lab Pemrograman 2,24.7,56,565,ber_ac,sehat
+L2 Lab Pemrograman 2,24.8,54,580,ber_ac,sehat
+L2 Lab Pemrograman 2,25.0,57,590,tanpa_ac,sehat
+L1 Lab Pemrograman 1,25.0,58,600,ber_ac,sehat
+R7 Ruang Kelas D3,25.2,55,610,ber_ac,sehat
+R7 Ruang Kelas D3,25.5,58,620,tanpa_ac,sehat
+L12 Lab Interface & Peripheral,25.5,56,640,ber_ac,sehat
+L1 Lab Pemrograman 1,25.7,57,655,ber_ac,sehat
+L6 Lab Sensor & Wireless,25.8,59,670,ber_ac,sehat
+L1 Lab Pemrograman 1,26.0,59,660,tanpa_ac,sehat
+L6 Lab Sensor & Wireless,26.0,58,685,ber_ac,sehat
+L12 Lab Interface & Peripheral,26.0,62,850,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,26.2,60,680,tanpa_ac,sehat
+R7 Ruang Kelas D3,26.3,63,870,ber_ac,sedang
+L12 Lab Interface & Peripheral,26.5,60,700,tanpa_ac,sehat
+R7 Ruang Kelas D3,26.5,64,890,ber_ac,sedang
+L2 Lab Pemrograman 2,26.8,61,720,tanpa_ac,sehat
+L9 Lab Keamanan dan Jaringan,26.8,64,920,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,27.0,62,740,tanpa_ac,sehat
+L12 Lab Interface & Peripheral,27.0,65,940,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,27.2,61,750,tanpa_ac,sehat
+L6 Lab Sensor & Wireless,27.2,65,960,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,27.5,64,860,tanpa_ac,sedang
+R7 Ruang Kelas D3,27.5,66,990,ber_ac,sedang
+R7 Ruang Kelas D3,27.7,66,1010,ber_ac,sedang
+R7 Ruang Kelas D3,27.8,65,880,tanpa_ac,sedang
+R7 Ruang Kelas D3,27.9,67,1040,ber_ac,sedang
+L6 Lab Sensor & Wireless,28.0,66,910,tanpa_ac,sedang
+L1 Lab Pemrograman 1,28.0,67,1060,ber_ac,sedang
+L2 Lab Pemrograman 2,28.2,67,950,tanpa_ac,sedang
+L12 Lab Interface & Peripheral,28.2,68,1090,ber_ac,sedang
+R7 Ruang Kelas D3,28.5,68,980,tanpa_ac,sedang
+L9 Lab Keamanan dan Jaringan,28.5,69,1120,ber_ac,sedang
+R7 Ruang Kelas D3,28.7,68,1150,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,28.8,69,1020,tanpa_ac,sedang
+L2 Lab Pemrograman 2,28.9,70,1180,ber_ac,sedang
+L2 Lab Pemrograman 2,29.0,70,1050,tanpa_ac,sedang
+L2 Lab Pemrograman 2,29.0,70,1200,ber_ac,sedang
+L9 Lab Keamanan dan Jaringan,29.2,71,1080,tanpa_ac,sedang
+R7 Ruang Kelas D3,29.4,70,1110,tanpa_ac,sedang
+L2 Lab Pemrograman 2,29.5,72,1140,tanpa_ac,sedang
+L6 Lab Sensor & Wireless,29.7,71,1170,tanpa_ac,sedang
+L9 Lab Keamanan dan Jaringan,29.8,72,1200,tanpa_ac,sedang
+L9 Lab Keamanan dan Jaringan,30.0,73,1230,tanpa_ac,sedang
+R7 Ruang Kelas D3,30.0,75,1420,ber_ac,buruk
+L9 Lab Keamanan dan Jaringan,30.2,73,1260,tanpa_ac,sedang
+L9 Lab Keamanan dan Jaringan,30.3,76,1460,ber_ac,buruk
+L2 Lab Pemrograman 2,30.4,74,1290,tanpa_ac,sedang
+R7 Ruang Kelas D3,30.5,78,1500,ber_ac,buruk
+L2 Lab Pemrograman 2,30.8,77,1540,ber_ac,buruk
+L2 Lab Pemrograman 2,31.0,76,1450,tanpa_ac,buruk
+R7 Ruang Kelas D3,31.0,78,1580,ber_ac,buruk
+L12 Lab Interface & Peripheral,31.2,79,1620,ber_ac,buruk
+L2 Lab Pemrograman 2,31.5,77,1520,tanpa_ac,buruk
+L6 Lab Sensor & Wireless,31.5,80,1680,ber_ac,buruk
+L6 Lab Sensor & Wireless,31.8,79,1720,ber_ac,buruk
+L9 Lab Keamanan dan Jaringan,32.0,78,1600,tanpa_ac,buruk
+L6 Lab Sensor & Wireless,32.0,80,1780,ber_ac,buruk
+L9 Lab Keamanan dan Jaringan,32.3,81,1820,ber_ac,buruk
+L12 Lab Interface & Peripheral,32.5,80,1680,tanpa_ac,buruk
+R7 Ruang Kelas D3,32.5,82,1880,ber_ac,buruk
+R7 Ruang Kelas D3,32.8,83,1950,ber_ac,buruk
+R7 Ruang Kelas D3,33.0,81,1760,tanpa_ac,buruk
+L6 Lab Sensor & Wireless,33.0,82,2000,ber_ac,buruk
+L12 Lab Interface & Peripheral,33.2,82,1850,tanpa_ac,buruk
+L6 Lab Sensor & Wireless,33.2,84,2050,ber_ac,buruk
+L6 Lab Sensor & Wireless,33.5,83,1920,tanpa_ac,buruk
+L12 Lab Interface & Peripheral,33.5,85,2120,ber_ac,buruk
+L12 Lab Interface & Peripheral,33.8,84,1990,tanpa_ac,buruk
+L12 Lab Interface & Peripheral,34.0,85,2080,tanpa_ac,buruk
+L12 Lab Interface & Peripheral,34.2,85,2150,tanpa_ac,buruk
+R7 Ruang Kelas D3,34.5,86,2220,tanpa_ac,buruk
+L1 Lab Pemrograman 1,34.8,87,2280,tanpa_ac,buruk
+L1 Lab Pemrograman 1,35.0,88,2350,tanpa_ac,buruk
+L12 Lab Interface & Peripheral,35.3,89,2420,tanpa_ac,buruk
+L1 Lab Pemrograman 1,35.8,90,2500,tanpa_ac,buruk
