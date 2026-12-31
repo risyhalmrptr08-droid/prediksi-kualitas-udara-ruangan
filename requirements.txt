@@ -1,0 +1,11 @@
+# CADANGAN. Utamakan: pip install -r models/requirements_deploy.txt
+# (berisi versi scikit-learn yang sama persis dengan Google Colab)
+scikit-learn
+numpy
+pandas
+joblib
+fastapi
+uvicorn
+psutil
+pytest
+httpx
